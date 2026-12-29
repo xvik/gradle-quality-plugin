@@ -26,7 +26,7 @@ wrapper {
 
 ext {
     animalsnifferVersion = '2.0.1'
-    cpdVersion = '3.5'
+    cpdVersion = '4.0'
     spotbugsPluginVersion = '6.4.8'
     docVersion = '6.1.0'
 }
